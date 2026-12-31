@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "note": "Mẫu cấu trúc theo dõi, không chứa dữ liệu khách hàng. Repo này public: chỉ giữ schema và danh sách trống; lưu lead thực (tên, nhu cầu, ngày) ở sổ riêng có quyền truy cập.",
+  "schema": {
+    "source": {
+      "type": "string",
+      "enum": [
+        "comment",
+        "inbox",
+        "email"
+      ]
+    },
+    "name": {
+      "type": "string"
+    },
+    "need": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "mới",
+        "đã báo giá",
+        "chốt",
+        "đã giao"
+      ]
+    },
+    "date": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "leads": []
+}
